@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="radix0x0 - Aditya Gaur: Security Engineering, Threat Modeling, Agentic &amp; Wireless Defense">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f4ee"/>
+      <stop offset="100%" stop-color="#edeae0"/>
+    </linearGradient>
+    <linearGradient id="copper-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b4531a"/>
+      <stop offset="60%" stop-color="#1e5f8a"/>
+      <stop offset="100%" stop-color="#edeae0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2ddd0" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="220" rx="14" fill="url(#bg-light)"/>
+  <rect width="900" height="220" rx="14" fill="url(#grid-light)" opacity="0.8"/>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="13.5" fill="none" stroke="#d5cfc0" stroke-width="1.5"/>
+
+  <!-- Top bar -->
+  <circle cx="28" cy="26" r="5" fill="#b4531a"/>
+  <circle cx="46" cy="26" r="5" fill="#1e5f8a" opacity="0.8"/>
+  <circle cx="64" cy="26" r="5" fill="#c5bfb0"/>
+  <text x="84" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#1e5f8a" letter-spacing="0.5">
+    uid=0(radix0x0)  ~/lab  $ whoami
+  </text>
+  <line x1="20" y1="44" x2="880" y2="44" stroke="#dbd5c6" stroke-width="1"/>
+
+  <!-- Main identity -->
+  <text x="32" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="700" fill="#14161a" letter-spacing="-1">
+    radix<tspan fill="#b4531a">0x0</tspan>
+  </text>
+  <text x="275" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#4b5563">
+    //  Aditya Gaur
+  </text>
+
+  <!-- Accent divider -->
+  <rect x="32" y="118" width="420" height="2" rx="1" fill="url(#copper-line-light)"/>
+
+  <!-- Subtitle -->
+  <text x="32" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#272b33">
+    Security Engineering  ·  Threat Modeling  ·  Agentic &amp; Wireless Defense
+  </text>
+  <text x="32" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#1e5f8a">
+    "Paint a scene, not a spec sheet."
+  </text>
+
+  <!-- Right-side credential panel -->
+  <rect x="616" y="64" width="254" height="128" rx="10" fill="#f6f4ee" fill-opacity="0.92" stroke="#d5cfc0" stroke-width="1"/>
+  <text x="634" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4531a" letter-spacing="1">
+    CLEARANCE // SIGNALS
+  </text>
+  <line x1="634" y1="97" x2="852" y2="97" stroke="#e2ddd0" stroke-width="1"/>
+  <text x="634" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#14161a">
+    <tspan fill="#b4531a">&gt;</tspan> ACM WiSec '25 SoK
+  </text>
+  <text x="634" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#14161a">
+    <tspan fill="#b4531a">&gt;</tspan> rSentinel (Patent Pending)
+  </text>
+  <text x="634" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#14161a">
+    <tspan fill="#b4531a">&gt;</tspan> JHU ISI Guest Lecturer
+  </text>
+  <text x="634" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#1e5f8a">
+    [ status: 0x0_VERIFIED ]
+  </text>
+</svg>

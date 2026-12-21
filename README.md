@@ -50,7 +50,7 @@ Security engineering, threat modeling, systems hardening, and offensive/defensiv
 
 | Repository | Focus | Stack / Domain |
 | :--- | :--- | :--- |
-| **[`frag-vt`](https://github.com/radix0x0/frag-vt)** | Modular Python/PyQt5 & Bash verification suite for 802.11 FragAttacks (WEP to WPA3) | `Python` · `PyQt5` · `Bash` · `CLI` |
+| **[`nullframe`](https://github.com/radix0x0/nullframe)** | Deterministic terminal 802.11 verification toolkit and modular agentic harness | `Python` · `Agentic` · `802.11` · `CLI` |
 | **[`Etovucca`](https://github.com/radix0x0/Etovucca)** | *BallotSec Quest*: 4-stage Dockerized e-voting CTF lab (XSS, Shellshock, privesc, BOF) | `Docker` · `C` · `Python` · `CTF` |
 | **[`Arch-Linux-Installation-Script`](https://github.com/radix0x0/Arch-Linux-Installation-Script)** | Parameterized Arch Linux installer with LVM on LUKS2, TPM2, and PIN sealing | `Bash` · `LUKS2` · `TPM2` · `Arch` |
 | **[`OpenWrt-Tp-Link-C6`](https://github.com/radix0x0/OpenWrt-Tp-Link-C6)** | OpenWrt installation, TFTPD recovery, and VLAN/firewall hardening guide | `OpenWrt` · `Networking` · `Hardening` |
@@ -61,10 +61,8 @@ Security engineering, threat modeling, systems hardening, and offensive/defensiv
 
   - **[`BattleShipGame`](https://github.com/radix0x0/BattleShipGame)**: Star Trek (2009) themed Java CLI Battleship v2 with tactical ASCII radar, multi-ship fleet, and difficulty modes.
   - **[`ArchLinuxInstallationScript_Dell_G3_3579`](https://github.com/radix0x0/ArchLinuxInstallationScript_Dell_G3_3579)**: Parameterized Arch Linux installation and hardware profile for Dell G3 3579.
-  - **[`fragattacks`](https://github.com/radix0x0/fragattacks)**: 802.11 FragAttacks research and testing fork.
   - **[`Infinity`](https://github.com/radix0x0/Infinity)**: Safe, configurable Bash resource-exhaustion & `ulimit`/cgroup defense lab tool.
   - **[`StopNvidiaInArch`](https://github.com/radix0x0/StopNvidiaInArch)**: Systemd oneshot service and ACPI helper to disable discrete Nvidia GPUs in Arch/Manjaro.
-  - **[`it-cert-automation-practice`](https://github.com/radix0x0/it-cert-automation-practice)**: Google IT Automation with Python practice exercises with `unittest`/`pytest` suite.
 
 </details>
 
